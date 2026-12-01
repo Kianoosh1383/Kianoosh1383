@@ -1,5 +1,6 @@
-- 👋 Hi, I’m Kianoosh Soleymani
-- 👀 I’m interested in python and ml
-- 🌱 I’m currently learning python
-- 📫 How to reach me kianoosh.solymani@gmail.com
-
+- 👋 Hi, I'm Kianoosh Solymani.
+- 💻 I'm interested in DevOps, Linux, Cloud Computing, and Automation.
+- 🐳 I'm currently learning Docker, Docker Compose, Git, and CI/CD with GitHub Actions.
+- 🚀 Building hands-on DevOps projects to improve my practical skills.
+- 🐍 Also interested in Python.
+- 📫 Reach me at: kianoosh.solymani@gmail.com
